@@ -1,15 +1,15 @@
 <div class="fixed inset-0 bg-black/50 flex items-center justify-center p-4 z-50">
-    <div class="bg-white rounded-xl p-6 max-w-xs w-full text-center shadow-xl animate-[bounce_0.5s_ease-out]">
-        <div class="text-5xl mb-4">🎉</div>
-        <h2 class="text-3xl font-bold text-amber-500 mb-2">BINGO!</h2>
-        <p class="text-gray-600 mb-6">You completed a line!</p>
+    <div class="bg-cru-blue rounded-3xl p-6 max-w-xs w-full text-center shadow-xl animate-[bounce_0.5s_ease-out] border border-white/10">
+        <div class="text-5xl mb-4 text-cru-gold">★</div>
+        <h2 class="text-3xl font-bold text-cru-white mb-2">BINGO!</h2>
+        <p class="text-cru-white/80 mb-6">A Raposa conquistou outra linha. Vamos continuar!</p>
 
         <button
             hx-post="/dismiss-modal"
             hx-target="#game-container"
             hx-swap="outerHTML"
-            class="w-full bg-accent text-white font-semibold py-3 px-6 rounded-lg active:bg-accent-light transition-colors">
-            Keep Playing
+            class="w-full button-cru font-semibold py-3 px-6 rounded-2xl transition-colors">
+            Continuar Jogando
         </button>
     </div>
 </div>

@@ -161,3 +161,107 @@ button:disabled {
 .animate-\[bounce_0\.5s_ease-out\] {
     animation: bounce 0.5s ease-out;
 }
+
+:root {
+    color-scheme: dark;
+    --cru-blue: #00308f;
+    --cru-blue-dark: #001f46;
+    --cru-blue-light: #4f7fe5;
+    --cru-white: #f8fafc;
+    --cru-gold: #f7c948;
+}
+
+html {
+    min-height: 100%;
+    background: radial-gradient(circle at top, rgba(255,255,255,0.08), transparent 24%), linear-gradient(180deg, var(--cru-blue), var(--cru-blue-dark));
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    background: transparent;
+    color: var(--cru-white);
+}
+
+body::before {
+    content: "★ ★ ★ ★ ★";
+    position: fixed;
+    top: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.1);
+    letter-spacing: 1rem;
+    pointer-events: none;
+    z-index: 0;
+}
+
+#app {
+    position: relative;
+    z-index: 1;
+}
+
+.bg-cru-blue {
+    background-color: var(--cru-blue);
+}
+
+.bg-cru-blue-dark {
+    background-color: var(--cru-blue-dark);
+}
+
+.bg-cru-white {
+    background-color: var(--cru-white);
+}
+
+.text-cru-blue {
+    color: var(--cru-blue);
+}
+
+.text-cru-white {
+    color: var(--cru-white);
+}
+
+.text-cru-gold {
+    color: var(--cru-gold);
+}
+
+.border-cru-gold {
+    border-color: var(--cru-gold);
+}
+
+.button-cru {
+    background: linear-gradient(135deg, #0e3c8c 0%, #00286f 100%);
+    color: var(--cru-white);
+}
+
+.button-cru:hover {
+    filter: brightness(1.05);
+}
+
+.button-cru:active {
+    filter: brightness(0.95);
+}
+
+.bg-cru-card {
+    background-color: rgba(248, 250, 252, 0.95);
+}
+
+.shadow-cru {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.22);
+}
+
+.bg-cru-blue-light {
+    background-color: var(--cru-blue-light);
+}
+
+.text-cru-white\/80 {
+    color: rgba(248, 250, 252, 0.8);
+}
+
+.border-white\/10 {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.bg-white\/5 {
+    background-color: rgba(255, 255, 255, 0.05);
+}
